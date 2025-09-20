@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salchipapas</title>
+    <link rel="stylesheet" href="estilos_salchipapas.css">
+</head>
+<body>
+    <style>
+        body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: white;
+    text-align: center;
+    background-image: url("./imgmenu/LOGO.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.header-salchipapas {
+    width: 100%;
+    background: linear-gradient(to right, #6A11CB, #2575FC);
+    padding: 15px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-salchipapas h1 {
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 4px 4px #000000;
+    margin: 0;
+}
+
+.galeria-salchipapas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin-bottom: 50px;
+}
+
+.item-salchipapa {
+    background-color:#1c201f ;
+    border: 2px solid #fdfcfc;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    width: 250px;
+    height: 300px;
+}
+
+.item-salchipapa img {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: calc(100% - 20px);
+    height: calc(100% - 70px);
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #dcdcdc;
+}
+
+.item-salchipapa p {
+    background: linear-gradient(to right, #6A11CB, #2575FC);
+    padding: 8px 15px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 1.2em;
+    line-height: 1.2;
+    text-shadow: 2px 2px #000000;
+}
+
+.boton-atras {
+    background: linear-gradient(to right, #6A11CB, #2575FC);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 2em;
+    font-weight: bold;
+    text-shadow: 3px 3px #000000;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.boton-atras:hover {
+    transform: translateY(-3px);
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 1300px) {
+    .galeria-salchipapas {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .header-salchipapas h1 {
+        font-size: 2.5em;
+    }
+    .item-salchipapa {
+        height: 250px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header-salchipapas h1 {
+        font-size: 2em;
+    }
+    .item-salchipapa p {
+        font-size: 1em;
+    }
+    .boton-atras {
+        font-size: 1.5em;
+        padding: 10px 20px;
+    }
+    .galeria-salchipapas {
+        grid-template-columns: 1fr;
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 300px) {
+    .header-salchipapas h1 {
+        font-size: 1.5em;
+    }
+    .item-salchipapa p {
+        font-size: 0.8em;
+    }
+    .boton-atras {
+        font-size: 1.2em;
+        padding: 8px 15px;
+    }
+}
+    </style>
+    <div class="header-salchipapas">
+        <h1>SALCHIPAPAS</h1>
+    </div>
+
+    <div class="galeria-salchipapas">
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen10.jpeg" alt="Choripapa">
+            <p>CHORIPAPA</p>
+        </div>
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen11.jpeg" alt="Salchipapa con Pollo">
+            <p>SALCHIPAPA CON<br>POLLO</p>
+        </div>
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen12.jpeg" alt="Salchipapa con Queso">
+            <p>SALCHIPAPA CON<br>QUESO</p>
+        </div>
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen13.jpeg" alt="Salchipapa con Queso Cheddar">
+            <p>SALCHIPAPA<br>QUESO CHEDDAR</p>
+        </div>
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen8.jpeg" alt="Salchipapa con Lechuga">
+            <p>SALCHIPAPA CON<br>LECHUGA</p>
+        </div>
+        <div class="item-salchipapa">
+            <img src="./imgSalchipapa/imagen9.jpeg" alt="Salchipapa Costeña">
+            <p>SALCHIPAPA<br>COSTEÑA</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="boton-atras">ATRAS</a>
+</body>
+</html>
